@@ -1,0 +1,54 @@
+ body{
+    background-color: #F0F2F5;
+ }
+
+
+.main-part{
+    height: 500px;
+    width: 450px;
+    margin: auto;
+    margin-top: 100px;
+    overflow: hidden;
+    border-radius: 8px;
+    background-color: rgb(255, 148, 148);
+}
+
+#input{
+ display: block;
+ margin: auto;
+ margin-top: 40px;
+ font-size: 20px;
+ font-weight: 600;
+ width: 350px;
+ height: 55px;
+ border-radius: 20px;
+ background-color: #FFFFFF;
+}
+
+
+#btn{
+    margin: auto;
+    margin-top: 20px ;
+    display: block;
+    width: 150px;
+    font-size: 18px;
+    font-weight: 600;
+    height: 50px;
+    background-color: #16A34A;
+    border-radius: 20px;
+    margin-bottom: 40px;
+}
+
+#btn:hover{
+ background-color: #22C55E;
+}
+
+.ListContainer li {
+    font-size: 20px; 
+    font-weight: 500;
+    color: #000000;  
+    margin-top: 10px; 
+    list-style: none; 
+    display: flex;    
+    gap: 200px;
+}
